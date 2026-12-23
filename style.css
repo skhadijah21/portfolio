@@ -1,0 +1,69 @@
+/* Custom CSS: tukar --accent untuk menukar warna utama portfolio.
+   Bootstrap menyediakan grid, utilities, navbar, button dan card. */
+:root {
+    --accent: #155e63;
+    --accent-dark: #10474a;
+    --ink: #172b38;
+    --muted: #526471;
+    --line: #dbe3e8;
+    --surface: #f2f6f7;
+}
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--ink);
+    background: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-size: 1rem;
+    line-height: 1.65;
+}
+.page-container { max-width: 1080px; }
+.site-header { background: white; }
+.navbar { padding: 1rem 0; }
+.navbar-brand { font-size: 1.1rem; color: var(--ink); }
+.brand-dot { color: #5cbbc0; }
+.navbar .nav-link { color: var(--muted); font-weight: 500; }
+.navbar .nav-link.active { color: var(--accent); font-weight: 700; }
+a { color: var(--accent); }
+a:hover { color: var(--accent-dark); }
+.btn-primary {
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-bg: var(--accent-dark);
+    --bs-btn-hover-border-color: var(--accent-dark);
+    --bs-btn-active-bg: var(--accent-dark);
+    --bs-btn-active-border-color: var(--accent-dark);
+}
+.btn { border-radius: .35rem; font-weight: 600; }
+.hero { padding: 5rem 0; }
+.eyebrow { color: var(--accent); font-size: 1.05rem; font-weight: 700; margin: 0 0 .6rem; }
+.hero h1 { font-size: clamp(2.5rem, 7vw, 5.3rem); font-weight: 750; line-height: 1.05; letter-spacing: -.045em; margin: 0; }
+.hero-role { font-size: clamp(1.15rem, 3vw, 1.5rem); font-weight: 600; margin-top: 1rem; }
+.hero-description { max-width: 61ch; color: var(--muted); font-size: 1.1rem; }
+.profile-initials { aspect-ratio: 1 / 1; min-height: 200px; max-width: 320px; margin-inline: auto; background: var(--ink); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: .4rem; }
+.profile-initials > span { font-size: clamp(4rem, 10vw, 7rem); font-weight: 750; line-height: 1; letter-spacing: -.06em; }
+.profile-initials small { color: #c1d5da; margin-top: 1.15rem; font-size: .8rem; letter-spacing: .13em; }
+.section-space { padding: 3rem 0; }
+.section-title { font-size: 1.55rem; font-weight: 700; letter-spacing: -.02em; margin-bottom: 1rem; }
+.feature-block { height: 100%; border-top: 2px solid var(--accent); padding-top: 1rem; }
+.feature-block h3, .detail-block h3 { font-size: 1.13rem; font-weight: 700; }
+.page-heading { background: var(--surface); border-bottom: 1px solid var(--line); padding: 3rem 0; }
+.page-heading h1 { letter-spacing: -.035em; }
+.detail-block { border: 1px solid var(--line); padding: 1.5rem; border-radius: .4rem; }
+.skills-list .list-group-item { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; padding: .9rem 0; color: var(--ink); border-color: var(--line); }
+.skills-list .list-group-item span { color: var(--muted); font-size: .9rem; }
+.project-card { border: 1px solid var(--line); border-radius: .4rem; border-top: 3px solid var(--accent); }
+.project-type { font-size: .75rem; font-weight: 700; letter-spacing: .08em; color: var(--accent); }
+.tech-line { font-weight: 600; color: var(--ink); font-size: .9rem; }
+.project-link { font-weight: 650; }
+.contact-note { background: var(--surface); border-left: 3px solid var(--accent); padding: 1.5rem; }
+.site-footer { color: var(--muted); font-size: .9rem; background: var(--surface); }
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 100; background: white; padding: .5rem; }
+.skip-link:focus { top: 1rem; }
+@media (max-width: 767px) {
+    .hero { padding: 3rem 0; }
+    .profile-initials { max-width: 230px; }
+    .section-space, .page-heading { padding: 2rem 0; }
+    .navbar-nav { padding-top: .6rem; }
+}
